@@ -346,6 +346,32 @@
   .fm.human .k { color: var(--lightblue); } .fm.human p, .fm.human ul { color: rgba(255,255,255,0.88); }
   .contact a.book { font: 600 13px 'Poppins', sans-serif; padding: 10px 18px; border-radius: 10px; background: var(--white); color: var(--navy); text-decoration: none; }
   .opt-price .per { font-size: 15px; font-weight: 500; opacity: 0.85; }
+  .case { border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; display: grid; gap: 14px; margin-top: 14px; min-width: 0; }
+  .case:first-of-type { margin-top: 0; }
+  .case-k { font-size: 10.5px; letter-spacing: 1px; text-transform: uppercase; color: var(--blue); font-weight: 600; }
+  .case h3 { margin: -8px 0 0; font-size: 16px; font-weight: 700; color: var(--navy); line-height: 1.4; }
+  .case-p { margin: 0; font-size: 13.5px; line-height: 1.65; color: var(--body); }
+  .case .side-k { margin-bottom: -6px; }
+  .ba { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .ba-item { background: var(--soft); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+  .ba-item .k { font-size: 10.5px; letter-spacing: 1px; text-transform: uppercase; color: var(--faint); font-weight: 600; margin-bottom: 4px; }
+  .ba-item p { margin: 0; font-size: 13px; line-height: 1.55; color: var(--body); }
+  .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .stat { border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; min-width: 0; }
+  .stat .n { font-size: 22px; font-weight: 700; color: var(--navy); line-height: 1.2; font-variant-numeric: tabular-nums; }
+  .stat .l { font-size: 12px; line-height: 1.45; color: var(--muted); margin-top: 4px; }
+  .stat.hi { background: linear-gradient(135deg, var(--navy), var(--blue)); border-color: transparent; }
+  .stat.hi .n { color: var(--white); } .stat.hi .l { color: rgba(255,255,255,0.85); }
+  .projects, .press { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .project { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; min-width: 0; }
+  .project .pn { font-size: 14px; font-weight: 700; color: var(--navy); }
+  .project .pm { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12.5px; color: var(--muted); margin-top: 3px; }
+  .press-card { display: grid; gap: 4px; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; text-decoration: none; min-width: 0; }
+  .press-card:hover { border-color: var(--blue); background: #f4f9ff; }
+  .press-card .pk { font-size: 10.5px; letter-spacing: 1px; text-transform: uppercase; color: var(--faint); font-weight: 600; }
+  .press-card .pt { font-size: 13.5px; font-weight: 600; color: var(--navy); line-height: 1.45; }
+  .press-card .pl { font-size: 12px; font-weight: 600; color: var(--blue); }
+  @media (max-width: 600px) { .ba, .stats, .projects, .press { grid-template-columns: minmax(0, 1fr); } }
   .contact a.book:hover { background: var(--lightblue); }
   @media (max-width: 760px) { .lanes.three, .fixmap { grid-template-columns: minmax(0, 1fr); } }
 </style>
@@ -507,7 +533,7 @@
         <h3>We build it and hand you the keys</h3>
         <p>For firms that want it done, not another project on their plate. We map the business, design the fix, build it on your accounts and train your team to use it.</p>
         <ul>
-          <li>Starts with a 3 to 5 day Deep Discovery</li>
+          <li>Starts with Deep Discovery, 10 business days minimum</li>
           <li>We build, test and launch the systems</li>
           <li>Your team gets SOPs and training</li>
           <li>Best if you are short on time</li>
@@ -655,19 +681,59 @@
 
 <section>
   <div class="card">
+    <div class="eyebrow dark">Proof</div>
+    <h2>The work behind these systems</h2>
+    <p class="lede">These are the same systems and frameworks I use in my own family business and with current clients.</p>
+
+    <div class="case">
+      <div class="case-k">Private client &middot; Real estate developer, Portugal</div>
+      <h3>From a dashboard nobody used to a team that underwrites faster</h3>
+      <div class="ba">
+        <div class="ba-item"><div class="k">Where they started</div><p>A project management dashboard the team never adopted.</p></div>
+        <div class="ba-item"><div class="k">What we did</div><p>Connected all of their tools. We are now training the team to underwrite and analyze deals with Claude.</p></div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="n">4+ hrs</div><div class="l">saved every week on underwriting</div></div>
+        <div class="stat"><div class="n">All tools</div><div class="l">now connected in one place</div></div>
+        <div class="stat hi"><div class="n">~&euro;50M</div><div class="l">Vienna deal closed about a month ahead of schedule</div></div>
+      </div>
+      <div class="side-k">Current projects this client is involved in</div>
+      <div class="projects">
+        <div class="project"><div class="pn">Taipas</div><div class="pm"><span>Lisbon</span><span>Residential</span><span>GDV &euro;11.9M</span></div></div>
+        <div class="project"><div class="pn">Dos Fanqueiros</div><div class="pm"><span>Lisbon</span><span>Residential</span><span>GDV &euro;5.5M</span></div></div>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="case-k">Family business &middot; Dalfa</div>
+      <h3>One company brain for underwriting, LP reporting and property management</h3>
+      <p class="case-p">I worked inside our family real estate business and still serve as its fractional CTO. We set up Claude structures, agents and dashboards for underwriting, LP reporting and property management, then connected every tool to one company brain.</p>
+      <div class="src-row case-chips"><span class="src"><span class="dot" aria-hidden="true"></span>Underwriting</span><span class="src"><span class="dot" aria-hidden="true"></span>LP reporting</span><span class="src"><span class="dot" aria-hidden="true"></span>Property management</span><span class="src"><span class="dot" aria-hidden="true"></span>One company brain</span></div>
+      <div class="side-k">In the press</div>
+      <div class="press">
+        <a class="press-card" href="https://therealdeal.com/national/denver/2024/01/17/city-officials-poised-to-buy-denver-post-building-for-89m/"><span class="pk">The Real Deal &middot; January 2024</span><span class="pt">City officials poised to buy Denver Post building for $89M</span><span class="pl">Read the article &rarr;</span></a>
+        <a class="press-card" href="https://www.bizjournals.com/denver/news/2023/05/01/denver-top-leases-q1-2023.html"><span class="pk">Denver Business Journal &middot; May 2023</span><span class="pt">Denver metro's top leases of the first quarter</span><span class="pl">Read the article &rarr;</span></a>
+      </div>
+      <p class="side-note">Dalfa trades as American Properties and Kayan in the US, which is why those are the names in the coverage.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="card">
     <div class="eyebrow dark">How it runs</div>
     <h2>What happens, step by step</h2>
-    <p class="lede">Both paths are fixed in time and scope, so you know what you get and when. Deep Discovery takes 3 to 5 business days, depending on the size of your team and how many tools you run. The plan below shows the full five days.</p>
+    <p class="lede">Both paths have a clear scope, so you know exactly what you get. Deep Discovery takes 10 business days minimum, depending on the size of your team and how many tools you run. These are the steps it follows.</p>
     <div class="tabs" role="tablist" aria-label="Timeline">
-      <button type="button" class="tab" role="tab" id="tab-dfy" aria-controls="panel-dfy" aria-selected="true"><span class="t">Done For You</span><span class="u">Deep Discovery, 3 to 5 business days</span></button>
+      <button type="button" class="tab" role="tab" id="tab-dfy" aria-controls="panel-dfy" aria-selected="true"><span class="t">Done For You</span><span class="u">Deep Discovery, 10 business days minimum</span></button>
       <button type="button" class="tab" role="tab" id="tab-dwy" aria-controls="panel-dwy" aria-selected="false"><span class="t">Done With You</span><span class="u">$2,000 a month, first 6 weeks shown</span></button>
     </div>
     <div class="week" id="panel-dfy" role="tabpanel" aria-labelledby="tab-dfy">
-      <div class="day"><div class="day-tag">Day 1</div><div class="day-body"><h3>Intake and map the stack</h3><p>A short questionnaire, view only access to the key tools, and a map of every tool, what lives in it, and where it overlaps.</p></div></div>
-      <div class="day"><div class="day-tag">Day 2</div><div class="day-body"><h3>Team interviews and pipeline</h3><p>Up to three people walk through their real week, and we trace how deals, investors and partners move today.</p></div></div>
-      <div class="day"><div class="day-tag">Day 3</div><div class="day-body"><h3>Price the leaks and set the strategy</h3><p>Each gap ranked by cost and by effort to fix, using your numbers. Then an AI strategy matched to your team's appetite for change: which tools to keep, which to switch, and a realistic timeline.</p></div></div>
-      <div class="day"><div class="day-tag">Day 4</div><div class="day-body"><h3>Build options, SOPs and training</h3><p>Up to three possible builds, each with the cost of a first working version. Step by step SOPs for the key processes, AI training materials for the team and for leadership, and a working demo of the first fix.</p></div></div>
-      <div class="day final"><div class="day-tag">Day 5</div><div class="day-body"><h3>Findings session</h3><p>60 minutes with your team. You keep the report, strategy, build options, SOPs, training materials and demo.</p></div></div>
+      <div class="day"><div class="day-tag">Step 1</div><div class="day-body"><h3>Intake and map the stack</h3><p>A short questionnaire, view only access to the key tools, and a map of every tool, what lives in it, and where it overlaps.</p></div></div>
+      <div class="day"><div class="day-tag">Step 2</div><div class="day-body"><h3>Team interviews and pipeline</h3><p>Up to three people walk through their real week, and we trace how deals, investors and partners move today.</p></div></div>
+      <div class="day"><div class="day-tag">Step 3</div><div class="day-body"><h3>Price the leaks and set the strategy</h3><p>Each gap ranked by cost and by effort to fix, using your numbers. Then an AI strategy matched to your team's appetite for change: which tools to keep, which to switch, and a realistic timeline.</p></div></div>
+      <div class="day"><div class="day-tag">Step 4</div><div class="day-body"><h3>Build options, SOPs and training</h3><p>Up to three possible builds, each with the cost of a first working version. Step by step SOPs for the key processes, AI training materials for the team and for leadership, and a working demo of the first fix.</p></div></div>
+      <div class="day final"><div class="day-tag">Step 5</div><div class="day-body"><h3>Findings session</h3><p>60 minutes with your team. You keep the report, strategy, build options, SOPs, training materials and demo.</p></div></div>
     </div>
     <div class="week" id="panel-dwy" role="tabpanel" aria-labelledby="tab-dwy" hidden>
       <div class="day"><div class="day-tag">Week 1</div><div class="day-body"><h3>Map your week</h3><p>We walk through how the business really runs and pick the three biggest time drains to fix first.</p></div></div>
@@ -763,7 +829,7 @@
           <div class="opt-name">Done For You</div>
           <div class="opt-sub">Starts with Deep Discovery</div>
         </div>
-        <div class="opt-price"><div class="v">$3,500</div><div class="s">3 to 5 business days &middot; credited toward the build</div></div>
+        <div class="opt-price"><div class="v">$8,000</div><div class="s">10 business days minimum &middot; credited toward the build</div></div>
         <ul class="opt-list">
           <li><span class="tick">&#10003;</span><span><strong>Workflow and tool review.</strong> Every tool, what lives in it, and the overlap</span></li>
           <li><span class="tick">&#10003;</span><span><strong>Pipeline and relationship review.</strong> How deals, investors and partners move today</span></li>
@@ -791,7 +857,7 @@
         <span class="tag-now">First step</span>
         <div class="k">Phase 1</div>
         <h3>Deep Discovery</h3>
-        <div class="meta">$3,500<br>3 to 5 business days</div>
+        <div class="meta">$8,000<br>10 business days minimum</div>
         <p>The full picture of where time and deals leak, with a strategy, up to three costed build options, SOPs, training materials and a working demo.</p>
       </div>
       <div class="phase">
@@ -838,7 +904,7 @@
 
 <script>
 (function () {
-  var AUDIT = 3500, WEEKS = 48;
+  var AUDIT = 8000, WEEKS = 48;
   function num(id) { var v = parseFloat(document.getElementById(id).value); return isFinite(v) && v > 0 ? v : 0; }
   function money(n) { return "$" + Math.round(n).toLocaleString("en-US"); }
   function mult(m) { return (m >= 10 ? Math.round(m) : m.toFixed(1)) + "x"; }
